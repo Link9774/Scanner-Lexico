@@ -1,0 +1,98 @@
+// Arquivo de teste para o SCANNER
+// Contém tokens: tipos, identificadores, números inteiros e float, chars, operadores,
+// parênteses, chaves, vírgulas, ponto-e-vírgula, comentários simples e multilinha,
+// atribuições, expressões aritméticas e estruturas de controle básicas.
+
+int main() {
+    // Declaração de variáveis
+    int a, b;
+    float x = 3.14;
+    float y = .5;
+    char c = 'Z';
+
+    // Atribuições e expressões
+    a = 10;
+    b = a + 20;
+    x = a / 2;      // divisão inteira que deve promover para float no semântico
+    b = b - 1;
+    a = a + b * (2 + 3);
+
+    /* Comentário multilinha de teste
+       Deve ser ignorado pelo SCANNER mesmo contendo * e /
+       Ex.: /* teste interno */
+    */
+
+    // Estrutura condicional
+    if (a > b) {
+        a = a - 1;
+    } else {
+        a = a + 1;
+    }
+
+    // Loop while
+    while (a < 100) {
+        a = a + 1;
+    }
+
+    // Do-while
+    do {
+        b = b - 1;
+    } while (b != 0);
+
+    // Teste de operadores relacionais
+    if (x >= 2.0) {
+        x = x + 1.0;
+    }
+
+    return 0;
+}
+
+// ===============================================
+// BLOCOS DE TESTE: ERROS DE SCANNER/LEXER
+// Cada caso abaixo inclui um comentário indicando
+// o tipo de erro esperado para facilitar a validação.
+// ===============================================
+
+// 1) CARACTERES INVÁLIDOS/PROIBIDOS NO LÉXICO
+// Esperado: TOKEN_INVÁLIDO '@' '#' '`' '~' '¢'
+@ # ` ~ ¢
+
+
+// 3) CHAR NÃO FINALIZADO
+// Esperado: ERRO_CHAR_NAO_TERMINADO
+char ch1 = 'A
+
+// 4) CHAR VAZIO
+// Esperado: ERRO_CHAR_VAZIO
+char ch2 = '';
+
+// 5) CHAR COM MAIS DE UM CARACTERE
+// Esperado: ERRO_CHAR_TAMANHO
+char ch3 = 'AB';
+
+// 6) ESCAPE INVÁLIDO EM CHAR/STRING
+// Esperado: ERRO_ESCAPE_INVALIDO
+char ch4 = '\x';
+
+
+// 7) NÚMEROS MALFORMADOS
+// Esperado: ERRO_NUMERO_MALFORMADO
+int n1 = 1..2;      // ponto duplo
+float f2 = 1.2.3;   // múltiplos pontos
+int n2 = 123abc;    // sufixo alfabético indevido
+
+// 9) IDENTIFICADOR INICIANDO POR DÍGITO
+// Esperado: ERRO_IDENT_INICIA_DIGITO
+int 1abc = 5;
+
+// 10) COMENTÁRIO DE BLOCO NÃO FECHADO
+// Esperado: ERRO_COMENTARIO_NAO_TERMINADO
+/* comentário que nunca fecha...
+
+// 11) COMENTÁRIOS ANINHADOS (CASO A LINGUAGEM NÃO SUPORTE)
+// Esperado: ERRO_COMENTARIO_ANINHADO
+/* nível 1 /* nível 2 */ ainda nível 1 */
+
+// 14) FLOAT SEM DÍGITOS APÓS PONTO (SE NÃO ACEITO PELO LÉXICO)
+// Nota: algumas gramáticas aceitam "12." como válido; se não aceitar, tratar como erro.
+float f6 = 12.;

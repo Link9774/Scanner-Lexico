@@ -1,0 +1,14 @@
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\bin\Debug\net8.0\Scanner LI.exe
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\bin\Debug\net8.0\Scanner LI.deps.json
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\bin\Debug\net8.0\Scanner LI.runtimeconfig.json
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\bin\Debug\net8.0\Scanner LI.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\bin\Debug\net8.0\Scanner LI.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\Scanner LI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\Scanner LI.AssemblyInfoInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\Scanner LI.AssemblyInfo.cs
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\Scanner LI.csproj.CoreCompileInputs.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\Scanner LI.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\refint\Scanner LI.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\Scanner LI.pdb
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\Scanner LI.genruntimeconfig.cache
+C:\Users\pedro\OneDrive\Área de Trabalho\Scanner LI\obj\Debug\net8.0\ref\Scanner LI.dll
